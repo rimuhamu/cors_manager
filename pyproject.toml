@@ -1,0 +1,9 @@
+[project]
+name = "cors_manager"
+version = "1.0.0"
+description = "Manage CORS settings via Frappe site config"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"

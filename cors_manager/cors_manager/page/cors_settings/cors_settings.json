@@ -1,0 +1,21 @@
+{
+ "content": "cors_settings",
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "Page",
+ "icon": "shield",
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "CORS Manager",
+ "name": "cors-settings",
+ "owner": "Administrator",
+ "page_name": "cors-settings",
+ "restrict_to_domain": "",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": "",
+ "style": "",
+ "title": "CORS Settings"
+}

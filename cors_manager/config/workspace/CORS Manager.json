@@ -1,0 +1,47 @@
+{
+ "app": "cors_manager",
+ "category": "Modules",
+ "charts": [],
+ "content": "[{\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>CORS Manager<\\/b><\\/span>\",\"col\":12}},{\"type\":\"card\",\"data\":{\"card_name\":\"CORS Settings\",\"col\":12}}]",
+ "creation": "2024-01-01 00:00:00.000000",
+ "custom_icons": [],
+ "developer_mode_only": 0,
+ "disable_user_customization": 0,
+ "doctype": "Workspace",
+ "extends": "",
+ "extends_another_page": 0,
+ "hide_custom": 0,
+ "icon": "shield",
+ "is_default": 0,
+ "is_hidden": 0,
+ "label": "CORS Manager",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "CORS Settings",
+   "link_count": 0,
+   "link_to": "cors-settings",
+   "link_type": "Page",
+   "onboard": 1,
+   "type": "Link"
+  }
+ ],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "CORS Manager",
+ "name": "CORS Manager",
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 999,
+ "shortcuts": [],
+ "title": "CORS Manager"
+}

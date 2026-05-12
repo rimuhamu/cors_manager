@@ -1,0 +1,2 @@
+include requirements.txt
+recursive-include cors_manager *.json *.js *.css *.html *.txt *.md
